@@ -25,10 +25,13 @@ jobs:
           java-version: 17
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
+
+      - name: Align Expo package versions
+        run: npx expo install --fix
 
       - name: Prebuild Native Android
-        run: npx expo prebuild --platform android --non-interactive
+        run: npx expo prebuild --platform android --clean --non-interactive
 
       - name: Build Release APK
         run: |

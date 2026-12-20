@@ -61,4 +61,4 @@ jobs:
           token: ${{ secrets.EXPO_TOKEN }}
 
       - name: Publish OTA update to production channel
-        run: eas update --channel production --message "Auto OTA update from GitHub Actions: ${{ github.event.head_commit.message }}" --non-interactive
+        run: eas update --channel production --message "Auto OTA update from GitHub Actions" --non-interactive

@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Marin",
+    "slug": "marin-browser",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "marin",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f6cdd8"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.marin.browser"
+    },
+    "android": {
+      "package": "com.marin.browser",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#f6cdd8"
+      },
+      "permissions": [
+        "INTERNET",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/YOUR_EAS_PROJECT_ID",
+      "fallbackToCacheTimeout": 0,
+      "checkAutomatically": "ON_LOAD"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "YOUR_EAS_PROJECT_ID"
+      }
+    },
+    "plugins": [
+      [
+        "expo-updates",
+        {
+          "username": "YOUR_EXPO_USERNAME"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Marin ko downloaded videos aapki gallery mein save karne dein.",
+          "savePhotosPermission": "Marin ko downloaded videos aapki gallery mein save karne dein.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
